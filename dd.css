@@ -1,0 +1,74 @@
+@import url("https://fonts.googleapis.com/css2?family=Aref+Ruqaa:wght@700&display=swap");
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  max-width: 700px;
+  margin: auto;
+  padding: 20px;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  color: #2b2a4c;
+  background: repeating-linear-gradient(#fbf7ec 0 31px, #cfdcea 31px 32px);
+}
+
+h1 {
+  font-family: "Aref Ruqaa", serif;
+  text-align: center;
+  font-size: 2.5rem;
+}
+
+input,
+textarea,
+button {
+  display: block;
+  width: 100%;
+  margin-bottom: 10px;
+  padding: 10px;
+  font: inherit;
+  border: 2px solid #2b2a4c;
+  border-radius: 4px;
+}
+
+button {
+  background-color: #2b2a4c;
+  color: white;
+  cursor: pointer;
+}
+
+#notes {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+  gap: 24px;
+  margin-top: 30px;
+}
+
+.note {
+  position: relative;
+  padding: 24px 14px 14px;
+  background: #ffe989;
+  transform: rotate(-1deg);
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  box-shadow: 3px 4px 8px #0003;
+}
+
+.note::before {
+  content: "";
+  position: absolute;
+  top: -10-px;
+  left: 35%;
+  width: 30%;
+  height: 22px;
+  background: #e8897099;
+}
+
+.delete {
+  width: auto;
+  margin: 0;
+  padding: 4px 12px;
+  background: transparent;
+  color: #a12b2b;
+  border-color: #a12b2b;
+}
